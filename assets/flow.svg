@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="220" viewBox="0 0 1080 220" role="img" aria-labelledby="title desc">
+  <title id="title">Challenge solution flow</title>
+  <desc id="desc">Each folder reads stdin, runs processData, prints the answer, and records the challenge result.</desc>
+  <rect width="1080" height="220" rx="22" fill="#0b1220"/>
+  <rect x="1" y="1" width="1078" height="218" rx="21" fill="none" stroke="#94a3b8" stroke-opacity="0.35" stroke-width="2"/>
+  <g font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif">
+    <g transform="translate(40 48)"><rect width="232" height="124" rx="18" fill="#111c35" stroke="#38bdf8" stroke-opacity="0.55"/><text x="20" y="36" fill="#f8fafc" font-size="17" font-weight="700">stdin</text><text x="20" y="66" fill="#cbd5e1" font-size="13">test cases</text><text x="20" y="88" fill="#94a3b8" font-size="12">space-separated input</text></g>
+    <path d="M272 110 H312" stroke="#38bdf8" stroke-width="2.5"/><path d="M305 103 L312 110 L305 117" fill="none" stroke="#38bdf8" stroke-width="2.5"/>
+    <g transform="translate(312 48)"><rect width="224" height="124" rx="18" fill="#111c35" stroke="#38bdf8" stroke-opacity="0.55"/><text x="20" y="36" fill="#f8fafc" font-size="17" font-weight="700">processData()</text><text x="20" y="66" fill="#cbd5e1" font-size="13">one solution</text><text x="20" y="88" fill="#94a3b8" font-size="12">JavaScript</text></g>
+    <path d="M536 110 H576" stroke="#38bdf8" stroke-width="2.5"/><path d="M569 103 L576 110 L569 117" fill="none" stroke="#38bdf8" stroke-width="2.5"/>
+    <g transform="translate(576 48)"><rect width="224" height="124" rx="18" fill="#111c35" stroke="#86efac" stroke-opacity="0.6"/><text x="20" y="36" fill="#f8fafc" font-size="17" font-weight="700">stdout</text><text x="20" y="66" fill="#cbd5e1" font-size="13">answer</text><text x="20" y="88" fill="#94a3b8" font-size="12">one line per case</text></g>
+    <path d="M800 110 H840" stroke="#38bdf8" stroke-width="2.5"/><path d="M833 103 L840 110 L833 117" fill="none" stroke="#38bdf8" stroke-width="2.5"/>
+    <g transform="translate(840 48)"><rect width="208" height="124" rx="18" fill="#111c35" stroke="#86efac" stroke-opacity="0.6"/><text x="20" y="36" fill="#f8fafc" font-size="17" font-weight="700">Result</text><text x="20" y="66" fill="#cbd5e1" font-size="13">recorded score</text><text x="20" y="88" fill="#94a3b8" font-size="12">per folder</text></g>
+  </g>
+</svg>
